@@ -1,12 +1,12 @@
 # Privacy Policy
 
-**Effective as of 24 April 2025; updated 10 December 2026**
+**Effective as of 24 April 2025; updated 29 December 2026**
 
 This privacy policy applies to the FitForge app (hereby referred to as "Application") for mobile devices that was created by AC-DAC (hereby referred to as "Service Provider") as a Free service. This service is intended for use "AS IS".
 
 ## What information does the Application obtain and how is it used?
 
-The Application does not obtain any information when you download and use it. Registration is not required to use the Application. Your workouts and settings are stored on your device only. The camera is used only to scan a workout QR code when you choose to; images are not stored or sent.
+The Application does not obtain any information when you download and use it. Registration is not required to use the Application. Your workouts and settings are stored on your device only. The camera is used only to scan a workout QR code when you choose to; what it sees is not stored or sent. Photos you add to a workout's notes are chosen by you and copied into the Application's own storage on your device and are not sent anywhere. Reminders are scheduled by your device itself, and no server is involved. A backup file is made only when you ask for one, and goes only where you send it.
 
 ## Does the Application collect precise real time location information of the device?
 
